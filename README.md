@@ -1,6 +1,6 @@
 # **Task 1: Architecture & Component Design**
 
-![Deployment Pipeline](assets/AWS%20IoT%20Greengrass%20POS%20Deployment%20%26%20CICD%20Pipeline.png)
+![Retail Platform Architecture](assets/AWS%20IoT%20Greengrass%20POS%20Retail%20Platform%20Architecture.png)
 
 ### **1. Software Components Running on the POS Terminals (Offline-First)**
 Every physical POS terminal runs Linux and AWS IoT Greengrass Nucleus, which acts as the local runtime managing these modular applications (components):
@@ -28,7 +28,7 @@ In the diagram, we list Amazon DynamoDB / Amazon Aurora so you can pick the best
 
 # **Task 2: CI / Build & Package Stage**
 
-![Retail Platform Architecture](assets/AWS%20IoT%20Greengrass%20POS%20Retail%20Platform%20Architecture.png)
+![Deployment Pipeline](assets/AWS%20IoT%20Greengrass%20POS%20Deployment%20%26%20CICD%20Pipeline.png)
 
 Every code change to the POS application moves through an automated pipeline before touching any store terminal:
 - **Source & Trigger (GitHub / GitLab):** A merge or tag push to the `main` branch triggers the CI pipeline via webhook.
